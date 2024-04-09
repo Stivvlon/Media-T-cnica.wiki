@@ -1,0 +1,3 @@
+## Se llaman operadores relacionales o de comparación a aquellos que permiten comparar dos valores evaluando si se relacionan cumpliendo el ser menor uno que otro, mayor uno que otro, igual uno que otro, etc. Los operadores lógicos permiten además introducir nexos entre condiciones como “y se cumple también que” ó .
+
+![Captura de pantalla (26)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/49bf6d7a-6a95-430e-8d0b-66d95fc4c8ea)
