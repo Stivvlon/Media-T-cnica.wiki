@@ -8,11 +8,11 @@ Atenciones tiene una relación de asociación y multiplicidad con la clase espec
 METODOS ADICIONALES PARA CADA CLASE:
 
 -Persona:
-edad
-tipo de ojo
+edad.
+tipo de ojo.
 -Paciente:
-peso
-altura
+peso.
+altura.
 -Especialista:
 números de pacientes
 horas de trabajo
