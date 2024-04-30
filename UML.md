@@ -1,4 +1,4 @@
-
+1. 
 ![Captura de pantalla (36)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/95692f10-9ac0-4b9f-a048-5a2dfbcc2405)
 ### 23-04-2024
 ![Captura de pantalla (37)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/a0d5286c-40c6-4e91-810f-54d22ba4af30)
@@ -7,22 +7,22 @@
 Atenciones tiene una relación de asociación y multiplicidad con la clase especialista y la clase nota de evaluación tiene una relación de asociación y multiplicidad con las clases especialistas y pacientes, quienes tienen una relación de herencia con la clase personas.
 METODOS ADICIONALES PARA CADA CLASE:
 
--Persona:
-edad.
-tipo de ojo.
--Paciente:
-peso.
-altura.
--Especialista:
-números de pacientes
-horas de trabajo
--Nota de evaluación:
+1. -Persona:
+. edad.
+. tipo de ojo.
+2. -Paciente:
+. peso.
+. altura.
+3. -Especialista:
+. números de pacientes
+. horas de trabajo
+4. -Nota de evaluación:
 
--
--
--
--
--
+1. -
+1. -
+1. -
+1. -
+1. -
 ## 2.
 ![Captura de pantalla (38)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/53d52aa7-5f9e-42e2-a89e-f4381db8ce6e)
 ## 3.
