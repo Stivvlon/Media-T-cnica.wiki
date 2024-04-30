@@ -17,7 +17,8 @@ METODOS ADICIONALES PARA CADA CLASE:
 . números de pacientes
 . horas de trabajo
 4. -Nota de evaluación:
-
+.enfermedad
+.hora de ingreso
 1. -
 1. -
 1. -
