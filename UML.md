@@ -3,7 +3,26 @@
 ### 23-04-2024
 ![Captura de pantalla (37)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/a0d5286c-40c6-4e91-810f-54d22ba4af30)
 ## ACTIVIDAD
-1.
+## 1. hay 9 clases, entre ambulatoria, domiciliaria y hospitalaria hay una relación de herencia con atenciones y indicadores tiene una relación de multiplicidad con atenciones.
+Atenciones tiene una relación de asociación y multiplicidad con la clase especialista y la clase nota de evaluación tiene una relación de asociación y multiplicidad con las clases especialistas y pacientes, quienes tienen una relación de herencia con la clase personas.
+METODOS ADICIONALES PARA CADA CLASE:
+
+-Persona:
+edad
+tipo de ojo
+-Paciente:
+peso
+altura
+-Especialista:
+números de pacientes
+horas de trabajo
+-Nota de evaluación:
+
+-
+-
+-
+-
+-
 ## 2.
 ![Captura de pantalla (38)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/53d52aa7-5f9e-42e2-a89e-f4381db8ce6e)
 ## 3.
