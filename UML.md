@@ -6,3 +6,5 @@
 1.
 2.
 ![Captura de pantalla (38)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/53d52aa7-5f9e-42e2-a89e-f4381db8ce6e)
+3.
+![Captura de pantalla (39)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/863b97b7-ab57-4ec0-b6fc-b106805efa63)
