@@ -19,11 +19,11 @@ METODOS ADICIONALES PARA CADA CLASE:
 4. -Nota de evaluación:
 .enfermedad
 .hora de ingreso
-1. -
-1. -
-1. -
-1. -
-1. -
+1. -Atenciones: número,  capacidad.
+1. -Ambulatoria: ubicación, tipo de movilidad.
+1. -Domiciliaria: tipo, valor.
+1. -Hospitalaria: tipo de cuidado, horario.
+1. -Indicadores: cantidad, tiempo entre indicación.
 ## 2.
 ![Captura de pantalla (38)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/53d52aa7-5f9e-42e2-a89e-f4381db8ce6e)
 ## 3.
