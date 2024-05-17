@@ -4,3 +4,5 @@
 ![Captura de pantalla (28)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/f6c92dfa-e859-4a10-a660-2ea0c6a3832e)
 ![Captura de pantalla (31)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/a0baab55-634e-4439-8a5b-ca7ed656dafe)
 ![Captura de pantalla (33)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/12aaa0cb-ed14-4a0a-81a9-7ec51474a3a1)
+17/05/2024## 
+![Captura de pantalla (46)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/e1d3e871-3536-4f89-aaee-d620b75a0570)
