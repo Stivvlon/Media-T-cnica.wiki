@@ -6,6 +6,10 @@
 ![Captura de pantalla (33)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/12aaa0cb-ed14-4a0a-81a9-7ec51474a3a1)
 ## 17/05/2024
 ![Captura de pantalla (48)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/5d1533e2-8f94-45a7-abdf-0e5cda2b1c75)
+
+![Captura de pantalla (51)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/9943a98a-c13d-400d-8c0d-86557105e4f8)
+![Captura de pantalla (52)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/fd1cfe63-3827-4a30-82d0-f91838a12c85)
+
 ## 24/05/2024
 
 ![Captura de pantalla (54)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/8eb6aa0d-57f3-4817-8ca5-93e275e8f19f)
