@@ -1,3 +1,7 @@
+
+![vecto](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/d6cb9671-ebb5-46df-8acc-6198b308ffac)
+
+
 # ¿Qué son?
 Los vectores son estructuras de datos similares a los arreglos, pero más desarrollados, ya que entre otras cosas, crecen y decrecen dinámicamente, según se necesite. En algunos lenguajes, el tamaño de un arreglo queda fijo en tiempo de compilación. En otros lenguajes, la dimensión del arreglo, queda fijada en tiempo de ejecución. No obstante, una vez fijada, no puede alterarse. La real necesidad es que la estructura de datos pueda ajustar su capacidad dinámicamente durante todo el tiempo de ejecución. En ingles esta estructura de datos es vectors.
 
