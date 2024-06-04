@@ -9,6 +9,8 @@ La estructura de datos que puede crecer y decrecer dinámicamente, en todo momen
 
 Reparar que la estructura de datos vector es absolutamente general al almacenar objetos. En comparación, los arreglos son estructuras de datos de un solo tipo, por ejemplo un arreglo de enteros. Los vectores, al ser conjuntos de objetos pueden contener objetos de los más diversos tipos. Así podemos definir a un vector como el almacenamiento de una secuencia de objetos.
 
-![Racoon](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/be2330ad-091a-4784-b0d8-006102c9b2d9)
+
+![Captura de pantalla (63)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/438612b4-a6cb-4b02-8d01-11899ccc923b)
+1a-4784-b0d8-006102c9b2d9)
 
 
