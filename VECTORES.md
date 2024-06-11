@@ -19,6 +19,7 @@ Reparar que la estructura de datos vector es absolutamente general al almacenar 
 ##11-06-24
  
 ![Captura de pantalla (77)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/6ffb1863-7446-4b91-86bd-1dcb167f0ab2)
+![Captura de pantalla (79)](https://github.com/Stivvlon/Media-T-cnica/assets/161041040/13c3c7e5-ecc4-4fed-9d83-73c799405aaa)
 
 
 
